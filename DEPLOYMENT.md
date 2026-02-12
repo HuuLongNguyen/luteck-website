@@ -10,7 +10,21 @@ This is the easiest way as Vercel created Next.js.
 3.  Click "Add New..." -> "Project".
 4.  Import your GitHub repository `luteck-website`.
 5.  Vercel will detect Next.js automatically. Click **Deploy**.
-6.  Your site will be live at `https://luteck-website.vercel.app` (or similar).
+6.  Your site will be live at `https://luteck-website.vercel.app`.
+
+### Customizing Your Domain on Vercel
+You absolutely **CAN** change the link!
+
+1.  **Change the `.vercel.app` subdomain**:
+    - Go to your Project Settings -> Domains.
+    - You can edit the default domain to something like `luteck-consulting.vercel.app` (if available).
+
+2.  **Add a Custom Domain (Recommended for Business)**:
+    - Buy a domain like `luteck.com` from Namecheap, GoDaddy, or through Vercel.
+    - Go to Project Settings -> Domains in Vercel.
+    - Type `luteck.com` and click Add.
+    - Vercel will give you simple DNS records (A record or CNAME) to add to your domain registrar.
+    - HTTPS/SSL is automatically provisioned for free.
 
 ## 2. Docker / Self-Hosted
 If you want to host it on your own server (DigitalOcean, AWS, etc.):
