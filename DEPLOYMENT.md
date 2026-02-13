@@ -1,4 +1,4 @@
-# Deploying Luteck Website
+    # Deploying Luteck Website
 
 You have several options to deploy your Next.js application.
 
@@ -25,6 +25,20 @@ You absolutely **CAN** change the link!
     - Type `luteck.com` and click Add.
     - Vercel will give you simple DNS records (A record or CNAME) to add to your domain registrar.
     - HTTPS/SSL is automatically provisioned for free.
+
+## Automatic Deployments (CI/CD)
+Yes! This is built-in by default when you connect Vercel to GitHub.
+
+### How it works:
+1.  **Push to `main` branch**:
+    - Every time you run `git push origin main`, Vercel automatically detects the new commit.
+    - It builds your site and deploys the update immediately to your production URL.
+    - No manual `npm run build` or server restart needed.
+
+2.  **Pull Requests (Preview Mode)**:
+    - If you create a new branch/Pull Request (e.g., specific feature work), Vercel automatically creates a unique **Preview URL** for that branch.
+    - You can test your changes live *before* merging them into the main site.
+    - Once merged, the main site updates automatically.
 
 ## 2. Docker / Self-Hosted
 If you want to host it on your own server (DigitalOcean, AWS, etc.):

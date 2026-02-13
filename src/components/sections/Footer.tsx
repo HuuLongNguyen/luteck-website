@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Github, Linkedin, Twitter } from 'lucide-react';
+import { Logo } from '@/components/ui/Logo';
 
 export function Footer() {
     return (
@@ -7,7 +8,10 @@ export function Footer() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
                     <div className="md:col-span-1">
-                        <span className="text-2xl font-bold text-white mb-4 block tracking-tight">Luteck</span>
+                        <div className="flex items-center gap-2 mb-4">
+                            <Logo className="h-8 w-8" />
+                            <span className="text-2xl font-bold text-white tracking-tight">Luteck</span>
+                        </div>
                         <p className="text-sm leading-relaxed mb-4">
                             Empowering businesses with high-performance Microsoft solutions and strategic consulting.
                         </p>
@@ -54,8 +58,8 @@ export function Footer() {
                 </div>
 
                 <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
-                    <p>&copy; {new Date().getFullYear()} Luteck. All rights reserved.</p>
-                    <p className="mt-2 md:mt-0">Designed & Built with Next.js</p>
+                    <p>&copy; {new Date().getFullYear()} Luteck Software Consulting. All rights reserved.</p>
+                    <p className="mt-2 md:mt-0">Innovative Solutions for the Microsoft Cloud</p>
                 </div>
             </div>
         </footer>

@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Menu, X, Rocket } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { Logo } from '@/components/ui/Logo';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/utils';
 
@@ -22,7 +23,7 @@ export function Navigation() {
                     {/* Logo */}
                     <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer">
                         <Link href="/" className="flex items-center gap-2">
-                            <Rocket className="h-6 w-6 text-emerald-600" />
+                            <Logo className="h-8 w-8" />
                             <span className="font-bold text-xl text-slate-800 tracking-tight">Luteck</span>
                         </Link>
                     </div>

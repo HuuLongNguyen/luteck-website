@@ -68,7 +68,7 @@ export function Contact() {
                             </div>
                             <div>
                                 <h3 className="font-semibold text-lg mb-1">Email Us</h3>
-                                <p className="text-slate-400">contact@luteck.com</p>
+                                <p className="text-slate-400">contact@luteck.tech</p>
                             </div>
                         </div>
 
@@ -78,7 +78,7 @@ export function Contact() {
                             </div>
                             <div>
                                 <h3 className="font-semibold text-lg mb-1">Call Us</h3>
-                                <p className="text-slate-400">+1 (555) 123-4567</p>
+                                <p className="text-slate-400">+84 906 89 7272</p>
                             </div>
                         </div>
 
@@ -88,7 +88,7 @@ export function Contact() {
                             </div>
                             <div>
                                 <h3 className="font-semibold text-lg mb-1">Office</h3>
-                                <p className="text-slate-400">Silicon Valley, CA</p>
+                                <p className="text-slate-400">HCM, VN</p>
                             </div>
                         </div>
                     </div>
